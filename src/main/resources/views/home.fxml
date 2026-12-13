@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="cl.elprofecarreno.app.controller.HomeController"
+      styleClass="root-pane" spacing="10" prefWidth="1180" prefHeight="720">
+
+    <Label text="Chocolatería Dulce Cacao" styleClass="titulo-app"/>
+
+    <HBox spacing="15" alignment="CENTER_LEFT">
+        <Label fx:id="lblCantidad" styleClass="indicador"/>
+        <Label fx:id="lblTotal" styleClass="indicador"/>
+        <Label fx:id="lblDescuentoInfo" styleClass="indicador-sec"/>
+        <Region HBox.hgrow="ALWAYS"/>
+        <Label text="Buscar:"/>
+        <TextField fx:id="txtBusqueda" promptText="Código, RUT o nombre del cliente" prefWidth="280"/>
+        <Label text="Tipo:"/>
+        <ComboBox fx:id="cmbFiltroTipo" prefWidth="150"/>
+    </HBox>
+
+    <TableView fx:id="tblLotes" VBox.vgrow="ALWAYS">
+        <columns>
+            <TableColumn fx:id="colCodigo"   text="CÓDIGO"   prefWidth="90"/>
+            <TableColumn fx:id="colTipo"     text="TIPO"     prefWidth="110"/>
+            <TableColumn fx:id="colProducto" text="PRODUCTO" prefWidth="200"/>
+            <TableColumn fx:id="colCliente"  text="CLIENTE"  prefWidth="280"/>
+            <TableColumn fx:id="colEstado"   text="ESTADO"   prefWidth="140"/>
+            <TableColumn fx:id="colCosto"    text="COSTO"    prefWidth="110"/>
+        </columns>
+    </TableView>
+
+    <HBox spacing="10">
+        <Button fx:id="btnNuevo"    text="Nuevo lote"        onAction="#abrirNuevo"/>
+        <Button fx:id="btnEditar"   text="Editar"            onAction="#abrirEditar"/>
+        <Button fx:id="btnAvanzar"  text="Avanzar estado"    onAction="#avanzarEstado"/>
+        <Button fx:id="btnEliminar" text="Eliminar"          onAction="#eliminar"/>
+    </HBox>
+</VBox>

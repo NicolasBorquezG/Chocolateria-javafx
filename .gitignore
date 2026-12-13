@@ -1,0 +1,15 @@
+# Carpetas de compilación y dependencias
+target/
+build/
+bin/
+out/
+
+# Archivos de VS Code y otros IDEs
+.vscode/
+.idea/
+*.iml
+
+# Archivos de sistema y logs
+.DS_Store
+Thumbs.db
+*.log

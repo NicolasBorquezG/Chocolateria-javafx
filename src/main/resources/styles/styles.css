@@ -1,0 +1,22 @@
+.root-pane {
+    -fx-padding: 20;
+    -fx-background-color: #f7f2ea;
+}
+
+.titulo-app {
+    -fx-font-size: 24;
+    -fx-font-weight: bold;
+    -fx-text-fill: #4a2c20;
+}
+
+.indicador,
+.indicador-sec {
+    -fx-padding: 8;
+    -fx-background-color: #ead8c5;
+    -fx-background-radius: 6;
+}
+
+.row-en-preparacion { -fx-background-color: #fff0c2; }
+.row-en-reposo { -fx-background-color: #dcecf8; }
+.row-listo { -fx-background-color: #d8f2dc; }
+.row-vendido { -fx-background-color: #d9d9d9; }
